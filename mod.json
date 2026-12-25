@@ -1,0 +1,9 @@
+{
+    "geode": "6.1.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "theboxxxreal.no-fx-button",
+    "name": "No FX Button",
+    "version": "v1.0.0",
+    "developer": "theboxxxreal",
+    "description": "Turns on No Glow, No Audio Scale and No Particles for every object."
+}
