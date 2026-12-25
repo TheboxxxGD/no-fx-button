@@ -1,9 +1,24 @@
 {
     "geode": "6.1.0",
-    "gd": { "android": "2.2091", "win": "2.2091" },
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091"
+    },
     "id": "theboxxxreal.no-fx-button",
-    "name": "No FX Button",
-    "version": "v1.0.0",
+    "name": "Editor Helpers",
+    "version": "v1.1.0",
     "developer": "theboxxxreal",
-    "description": "Turns on No Glow, No Audio Scale and No Particles for every object."
+    "description": "No FX button and gamemode zone lines for the editor.",
+    "settings": {
+        "line-color": {
+            "type": "color",
+            "name": "Zone line color",
+            "default": "#00ff00"
+        },
+        "rainbow": {
+            "type": "bool",
+            "name": "RGB rainbow lines",
+            "default": false
+        }
+    }
 }
